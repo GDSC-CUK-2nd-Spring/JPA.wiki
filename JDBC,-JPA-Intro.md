@@ -147,4 +147,7 @@ JPA에서는 쿼리를 직접 작성하지 않기 때문에 필드가 변경되�
 - DB에서 반환된 정보를 ResultSet 매핑을 통해 객체로 변환해 준다.
 - 이 과정에서도 패러다임 불일치 문제를 해결해 준다.
 
+
+Notion-https://coordinated-seashore-77c.notion.site/Spring-9d67cc444202455cad2bf14586bbfe7c?pvs=4 
+
 [JPA 기본 개념과 사용 이유 ( Feat. JDBC )](https://velog.io/@kkimbj18/JPA-기본-개념과-사용-이유-Feat.-JDBC)
